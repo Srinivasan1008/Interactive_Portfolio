@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://srinivasan1008.github.io/Interactive_Portfolio/sitemap.xml
